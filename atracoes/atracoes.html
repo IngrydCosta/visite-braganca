@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atrações</title>
+    <link rel="stylesheet" href="atracoes.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+<body>
+    
+     <header>
+        <div class="header-menu">
+                <h1>Visite <span class="destaque">Bragança</span></h1>
+       
+    <nav>
+       <ul>
+            <li> <a href="../index.html" class="ativo">Home</a></li>
+            <li> <a href="../atracoes/atracoes.html">Atrações</a></li>
+            <li> <a href="../guia/guia.html">Guia</a></li>
+            <li> <a href="../roteiros/roteiros.html">Roteiros</a></li>
+            <li> <a href="../about/about.html">Sobre</a></li>
+       </ul>
+    </nav>
+         </div>
+     </header>
+
+     <section class="conteudo">
+        <div class="conteudo-principal">
+            <h3><span id="atracoes">ATRAÇÕES</span></h3>
+            <h1 class="frase">Os <span class="destaque-principal">lugares</span>,</h1>
+            <h1>que contam</h1>
+            <h1>Bragança.</h1>
+            <h2>Da cidadela medieval às serras intocadas, uma seleção dos pontos</h2> <h2>imperdíveis para qualquer viajante.</h2>
+
+        </div>
+</section>
+
+<section class="monumento-info">
+    <div class="monumento-container">
+       <div class="img-castelo foto-clicavel" data-src="../img/img-atracoes/castelo.png" 
+            data-legenda="Castelo de Bragança"></div>
+        <div class="coluna-texto">
+            <span class="subtitulo">MONUMENTO</span>
+            <h1>Castelo de Bragança</h1>
+            <p>Erguido no séc.XII por D. Sancho I, é um dos castelos mais bem preservados do país. A Torre de Menagem abriga o Museu Militar e oferece a melhor vista da cidade.</p>
+        </div>
+        </div>
+    </div>
+</section>
+
+<section class="patrimonio-info">
+    <div class="patrimonio-container">
+        <div class="coluna-texto">
+            <span class="subtitulo">PATRIMÔNIO</span>
+            <h1>Domus Municipalis</h1>
+           <p>Único edifício civil de arquitectura românica em toda a Península Ibérica. De planta pentagonal irregular, foi sede da assembleia dos homens-bons da cidadela.</p>
+        </div>
+         <div class="img-domusmunicipalis foto-clicavel" data-src="../img/img-atracoes/domus-municipalis.png" 
+            data-legenda="Domus Municipalis"></div>
+        </div>
+    </div>
+</section>
+ 
+<section class="religioso-info">
+    <div class="religioso-container">
+       <div class="img-secatedral foto-clicavel" data-src="../img/img-atracoes/se.png" 
+            data-legenda="Sé Catedral"></div>
+        </div></div>
+        <div class="coluna-texto">
+            <span class="subtitulo">RELIGIOSO</span>
+            <h1>Sé Catedral</h1>
+            <p>Construída no séc. XX no centro novo da cidade, marca o ritmo da vida bragançana. Interior sóbrio, vitrais contemporâneos.</p>
+        </div>
+        </div>
+    </div>
+</section>
+
+<section class="natureza-info">
+    <div class="natureza-container">
+        <div class="coluna-texto">
+            <span class="subtitulo">NATUREZA</span>
+            <h1>Parque Natural de Montesinho</h1>
+           <p>75.000 hectares de serras, lameiros e aldeias preservadas. Habitat do lobo-ibérico, da águia-real e de gente que vive ao ritmo das estações.</p>
+        </div>
+         <div class="img-parque foto-clicavel "data-src="../img/img-atracoes/montesinho.png" 
+            data-legenda="Parque Natural de Montesinho"></div>
+        </div>
+    </div>
+</section>
+
+<footer class="rodape-info">
+    <div class="rodape-container">
+        <div class="coluna-visite">
+            <h3>Visite <span class="detalhes">Bragança</span></h3>
+            <h4>Um convite para descobrir a cidade-castelo </h4> 
+            <h4>a hospitalidade de quem vive a serra.</h4>
+        </div>
+
+            <div class="coluna-explorar">
+            <h3>Explorar</h3>
+            <a href="./atracoes/atracoes.html" class="link-rodape">Atrações</a>
+            <a href="./roteiros/roteiros.html" class="link-rodape">Roteiros</a>
+            <a href="./guia/guia.html" class="link-rodape">Guia prático</a>
+            <a href="./sobre/sobre.html" class="link-rodape">Sobre</a>
+                
+        </div>
+       
+        <div class="coluna-contacto">
+            <h3>Contacto</h3>
+            <h4>Bragança, Portugal</h4>
+            <h4>braganca@visitebraganca.pt</h4>
+         </div>
+
+</footer>
+
+<script src="../index.js"></script>
+
+<div id="modal" class="modal-overlay" onclick="fecharModal()">
+    <span class="fechar-btn">&times;</span>
+    <img id="img-ampliada" class="modal-conteudo">
+    <div id="legenda-modal"></div>
+</div>
+
+</body>
+</html>
