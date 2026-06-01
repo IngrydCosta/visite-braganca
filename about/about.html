@@ -18,7 +18,7 @@
     <nav>
        <ul>
             <li> <a href="../index.html" class="ativo">Home</a></li>
-            <li> <a href="../atracoes/atracoes.html">Atrações</a></li>
+            <li> <a href="../atracoes/atracoes.php">Atrações</a></li>
             <li> <a href="../guia/guia.html">Guia</a></li>
             <li> <a href="../roteiros/roteiros.html">Roteiros</a></li>
             <li> <a href="../about/about.html">Sobre</a></li>
@@ -79,6 +79,46 @@
         <div class="relatorio-item">
             <h3>Data de entrega:</h3>
             <p>18/04/2026</p>
+        </div>
+
+        <hr style="border: 0; border-top: 1px solid #d4af37; margin: 40px 0;">
+
+        <div class="relatorio-item" id="server-side-info">
+            <span class="subtitulo">SERVER-SIDE INFO</span>
+            <h1>Implementação Backend (e-Fólio B)</h1>
+            
+            <h3>Esquema da Base de Dados</h3>
+            <p>A base de dados <strong>db_2201229</strong> utiliza o motor MySQL/MariaDB. A tabela principal é atracoes, com a seguinte estrutura:</p>
+            <ul>
+                <li><code>id</code>: INT (Chave Primária, Auto-incremento)</li>
+                <li><code>tipo</code>: VARCHAR (Categoria da atração)</li>
+                <li><code>titulo</code>: VARCHAR (Nome do local)</li>
+                <li><code>descricao</code>: TEXT (Texto informativo detalhado)</li>
+                <li><code>imagem_url</code>: VARCHAR (Caminho para o ficheiro de imagem)</li>
+                <li><code>legenda</code>: VARCHAR (Texto para o modal)</li>
+            </ul>
+
+            <h3>Página de Back-office</h3>
+            <p>Disponível em: <a href="../backoffice.php">backoffice.php</a></p>
+            <p>Permite a inserção de novos registos na base de dados através de um formulário que valida os campos obrigatórios e realiza a persistência via PHP/PDO.</p>
+
+            <h3>Serviço Web (API REST)</h3>
+            <p>Endpoint: <code>/api/atracoes.php</code></p>
+            
+            <h4>1. Método GET (Consulta)</h4>
+            <p>Retorna todos os registos em formato JSON.</p>
+            <p><strong>Exemplo de Pedido:</strong> <code>GET /api/atracoes.php</code></p>
+            
+            <h4>2. Método PUT (Manipulação)</h4>
+            <p>Permite atualizar o título ou a descrição de uma atração existente.</p>
+            <p><strong>Exemplo de Pedido (Body JSON):</strong></p>
+            <pre style="background: #f4f4f4; padding: 10px; border-radius: 4px; overflow-x: auto;">
+{
+    "id": 1,
+    "titulo": "Novo Nome do Castelo",
+    "descricao": "Nova descrição atualizada via API."
+}
+            </pre>
         </div>
     </div>
 </section>
